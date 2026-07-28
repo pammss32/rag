@@ -1,0 +1,10 @@
+[
+  {"question": "How do I install Foundry Local on Windows?", "answerable": true},
+  {"question": "Which port does the local inference service use?", "answerable": true},
+  {"question": "What are the three steps of the RAG pattern?", "answerable": true},
+  {"question": "Why should chunks overlap?", "answerable": true},
+  {"question": "How are embeddings stored in the database?", "answerable": true},
+  {"question": "What happens if I change the embedding model?", "answerable": true},
+  {"question": "What is the capital city of Turkey?", "answerable": false},
+  {"question": "How much does an Azure GPU virtual machine cost per hour?", "answerable": false}
+]

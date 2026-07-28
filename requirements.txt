@@ -1,0 +1,7 @@
+# Foundry Local SDK - Windows'ta WinML paketi (donanim hizlandirma) kullanilir.
+# Ikisini ayni ortama kurmayin: onnxruntime bagimliliklari cakisir.
+foundry-local-sdk-winml ; sys_platform == "win32"
+foundry-local-sdk ; sys_platform != "win32"
+openai>=1.40
+numpy>=1.26
+streamlit>=1.36
